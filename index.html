@@ -197,6 +197,10 @@ footer{background:var(--fg);color:rgba(255,255,255,.6);padding:60px 5% 40px}
 .footer-col a{display:block;font-size:14px;color:rgba(255,255,255,.5);margin-bottom:10px;transition:color .2s}
 .footer-col a:hover{color:#fff}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px}
+.soon{cursor:default;pointer-events:none;opacity:.75}
+.ej{display:inline-flex;align-items:center;gap:10px;min-height:44px;color:inherit;font-size:13px;text-decoration:none;opacity:.85;transition:opacity .2s}
+.ej:hover,.ej:focus-visible{opacity:1}
+.ej img{display:block;width:76px;height:34px;position:relative;top:4px}
 </style>
 </head>
 <body>
@@ -216,7 +220,7 @@ footer{background:var(--fg);color:rgba(255,255,255,.6);padding:60px 5% 40px}
     </div>
     <div class="nav-cta">
       <a href="app.html" class="btn btn-outline">Sign In</a>
-      <a href="#pricing" class="btn btn-primary">Start Free Trial</a>
+      <span class="btn btn-primary soon">Coming soon</span>
     </div>
   </div>
 </nav>
@@ -225,14 +229,14 @@ footer{background:var(--fg);color:rgba(255,255,255,.6);padding:60px 5% 40px}
 <section class="hero">
   <div class="hero-inner">
     <div>
-      <div class="hero-badge"><span></span>7-day free trial · No credit card required</div>
+      <div class="hero-badge"><span></span>New sign ups coming soon</div>
       <h1>Run your yard <span>smarter</span>, not harder</h1>
       <p class="hero-sub">Yard Flow brings all your horses, staff, health records and tasks into one simple platform. Built for professional stables of every size.</p>
       <div class="hero-cta">
-        <a href="#pricing" class="btn btn-primary btn-xl">Start Free Trial →</a>
+        <span class="btn btn-primary btn-xl soon">Coming soon</span>
         <a href="app.html" class="btn btn-outline btn-lg">Sign In</a>
       </div>
-      <div class="hero-note"><strong>7 days free</strong> — then £19.99/month. Cancel any time.</div>
+      <div class="hero-note">Already a customer? <strong>Sign in as normal.</strong></div>
     </div>
     <div class="hero-img">
       <div class="hero-mockup">
@@ -350,8 +354,8 @@ footer{background:var(--fg);color:rgba(255,255,255,.6);padding:60px 5% 40px}
   <div class="section-inner">
     <div class="text-center">
       <div class="section-label" style="color:rgba(255,255,255,.5)">Simple pricing</div>
-      <h2>Start free, pay when you're ready</h2>
-      <p class="section-sub">7 days free — no credit card required. Cancel any time.</p>
+      <h2>Opening to new yards soon</h2>
+      <p class="section-sub">Yard Flow is open to current customers only for now.</p>
     </div>
     <div class="pricing-grid">
       <div class="pricing-card">
@@ -365,7 +369,7 @@ footer{background:var(--fg);color:rgba(255,255,255,.6);padding:60px 5% 40px}
           <li>Works on any device</li>
           <li>Email support</li>
         </ul>
-        <a href="https://buy.stripe.com/14AdR9aMl2kwcQl6zd9MY01" class="pricing-btn pricing-btn-outline">Start Free Trial</a>
+        <span class="pricing-btn pricing-btn-outline soon">Coming soon</span>
       </div>
       <div class="pricing-card popular">
         <div class="popular-badge">Best Value — Save 25%</div>
@@ -379,10 +383,10 @@ footer{background:var(--fg);color:rgba(255,255,255,.6);padding:60px 5% 40px}
           <li>Early access to new features</li>
           <li>Single annual payment</li>
         </ul>
-        <a href="https://buy.stripe.com/8x2eVd4nX8IU5nT8Hl9MY00" class="pricing-btn pricing-btn-white">Start Free Trial</a>
+        <span class="pricing-btn pricing-btn-white soon">Coming soon</span>
       </div>
     </div>
-    <p class="trial-note"><strong>7 days free</strong> on both plans · No credit card needed to start · Cancel any time</p>
+    <p class="trial-note">Already a customer? <strong>Nothing changes for you.</strong> Sign in as normal.</p>
   </div>
 </section>
 
@@ -431,8 +435,8 @@ footer{background:var(--fg);color:rgba(255,255,255,.6);padding:60px 5% 40px}
     </div>
     <div class="faq-list">
       <div class="faq-item" onclick="toggleFaq(this)">
-        <div class="faq-q">Do I need a credit card to start the free trial? <span class="faq-arrow">▾</span></div>
-        <div class="faq-a">No — you can create your yard and use all features free for 7 days without entering any payment details. You'll only be asked to pay when your trial ends.</div>
+        <div class="faq-q">Can I sign up now? <span class="faq-arrow">▾</span></div>
+        <div class="faq-a">Not yet. Yard Flow is open to current customers only for now and new sign ups are coming soon. If you already use it, sign in as normal.</div>
       </div>
       <div class="faq-item" onclick="toggleFaq(this)">
         <div class="faq-q">How many horses and staff can I add? <span class="faq-arrow">▾</span></div>
@@ -462,9 +466,9 @@ footer{background:var(--fg);color:rgba(255,255,255,.6);padding:60px 5% 40px}
 <section class="cta-section">
   <div class="section-inner">
     <h2>Ready to transform your yard?</h2>
-    <p>Join stables already running smarter with Yard Flow. Start your 7-day free trial today.</p>
+    <p>New sign ups are coming soon. Already a customer? Sign in as normal.</p>
     <div class="cta-buttons">
-      <a href="#pricing" class="btn btn-white btn-xl">Start Free Trial →</a>
+      <span class="btn btn-white btn-xl soon">Coming soon</span>
       <a href="app.html" class="btn btn-transparent btn-lg">Sign In</a>
     </div>
   </div>
@@ -488,8 +492,6 @@ footer{background:var(--fg);color:rgba(255,255,255,.6);padding:60px 5% 40px}
       <div class="footer-col">
         <h4>Account</h4>
         <a href="app.html">Sign In</a>
-        <a href="#pricing">Start Free Trial</a>
-        <a href="#pricing">Create Yard</a>
       </div>
       <div class="footer-col">
         <h4>Legal</h4>
@@ -501,6 +503,7 @@ footer{background:var(--fg);color:rgba(255,255,255,.6);padding:60px 5% 40px}
     <div class="footer-bottom">
       <span>© 2026 Yard Flow. All rights reserved.</span>
       <span>Made for horse people, by horse people 🐴</span>
+      <a class="ej" href="https://ejency.com/?from=yardflow" target="_blank" rel="noopener" aria-label="Made by Ejency, opens in a new tab"><span>Made by</span><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjUwIC03NDcgMzAyNSAxMzU4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkVqZW5jeSI+PHBhdGggZmlsbD0iI2ZmNmIxYSIgZD0iTTE2NyAtNTAwSDU1NUw1MjggLTM4MkgxNDBaTTEyMyAtMzA5SDQyMUwzOTQgLTE5MUg5NlpNNzkgLTExOEg0NjdMNDQwIDBINTJaTTc3MCAtNTAwVjI5MFE3NzAgMzU1LjUgNzQ4LjEgNDE1UTcyNy4yIDQ3MS45IDY4OC45IDUxNi4yUTY1MC43IDU2MC4zIDYwMS4zIDU4NVE1NDkuMyA2MTEgNDk0IDYxMVE0MzcuMSA2MTEgMzY5LjUgNTc1LjZRMzEwLjkgNTQ1IDI1Ni45IDQ5NVEyMDEuOSA0NDQuMSAxNjguMiAzODguM1ExMjggMzIxLjUgMTI4IDI2MlExMjggMjE0LjggMTUxLjIgMTc2LjlRMTcyLjcgMTQxLjUgMjExLjkgMTE4LjZRMjc2LjIgODEgMzc5IDgxSDYxMFYyMDNIMzc5UTMwOS4zIDIwMyAyNzMuNiAyMjMuOVEyNjAuOCAyMzEuMyAyNTUuMyAyNDAuNVEyNTAgMjQ5LjEgMjUwIDI2MlEyNTAgMjg3LjYgMjcyLjcgMzI1LjNRMjk3LjQgMzY2LjMgMzM5LjggNDA1LjVRMzgxLjkgNDQ0LjQgNDI2LjEgNDY3LjVRNDY3LjEgNDg5IDQ5NCA0ODlRNTIwLjUgNDg5IDU0Ni43IDQ3NS45UTU3NC4zIDQ2Mi4xIDU5Ni42IDQzNi4zUTYyMC40IDQwOC45IDYzMy42IDM3Mi44UTY0OCAzMzMuOCA2NDggMjkwVi01MDBINzcwWk04MDggMjAzVjgxSDI2NTEuMUwyNTk5LjkgMjAzWk02MjYgLTY2NGE4MyA4MyAwIDEgMCAxNjYgMGE4MyA4MyAwIDEgMCAtMTY2IDBaIi8+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTExMjQuNSAxMlExMDQ5LjggMTIgOTkyLjIgLTIxLjVROTM0LjYgLTU0LjkgOTAxLjggLTExMy45UTg2OSAtMTcyLjkgODY5IC0yNTBRODY5IC0zMjcuMSA5MDIuNyAtMzg2LjFROTM2LjMgLTQ0NS4xIDk5NS4yIC00NzguNVExMDU0IC01MTIgMTEzMC41IC01MTJRMTE5Ny42IC01MTIgMTI1My40IC00NzcuNlExMzA5LjIgLTQ0My4yIDEzNDIuNyAtMzc2LjVRMTM3Ni4yIC0zMDkuOSAxMzc2LjIgLTIxNEgxMDExLjhRMTAxNi44IC0xNjUuMyAxMDUzLjIgLTEzNi42UTEwODkuNyAtMTA3LjkgMTEzNi42IC0xMDcuOVExMTc2LjggLTEwNy45IDEyMDIuNyAtMTI1LjJRMTIyOC41IC0xNDIuNSAxMjQxLjcgLTE3MEwxMzYzLjcgLTEyMy43UTEzNDMgLTgwLjcgMTMwOC45IC01MC4xUTEyNzQuOCAtMTkuNSAxMjI4LjUgLTMuOFExMTgyLjMgMTIgMTEyNC41IDEyWk0yNjQxIDIwMyAyNzI4LjMgLTYuNCAyNTAyIC01MDBIMjY1Mi4zTDI3OTEuMyAtMTYxTDI5MjQuMyAtNTAwSDMwNzVMMjc4MS4yIDIwM1pNMTQ0Ni44IDBWLTUwMEgxNTc1LjhMMTU4MS4zIC00MzIuOVExNjA1LjcgLTQ3MS4xIDE2NDIuOCAtNDkxLjZRMTY4MCAtNTEyIDE3MjcgLTUxMlExNzg3IC01MTIgMTgyOC42IC00ODcuOVExODcwLjIgLTQ2My43IDE4OTEuOSAtNDEzLjRRMTkxMy41IC0zNjMgMTkxMy4yIC0yODMuNVYwSDE3NzYuNFYtMjU2UTE3NzYuNCAtMzA0LjQgMTc2NS4yIC0zMzEuOFExNzU0IC0zNTkuMSAxNzMzLjkgLTM3MS4xUTE3MTMuOSAtMzgzIDE2ODYuNiAtMzgzLjdRMTYzNi43IC0zODUgMTYxMC4yIC0zNTMuOVExNTgzLjYgLTMyMi44IDE1ODMuNiAtMjYyLjhWMFpNMjI1NCAxMlEyMTc1LjYgMTIgMjExNC43IC0yMS41UTIwNTMuOCAtNTUgMjAxOS40IC0xMTQuM1ExOTg1IC0xNzMuNiAxOTg1IC0yNTBRMTk4NSAtMzI3IDIwMTkuMiAtMzg2UTIwNTMuNCAtNDQ1IDIxMTMuNyAtNDc4LjVRMjE3NCAtNTEyIDIyNTIgLTUxMlEyMzI4LjIgLTUxMiAyMzkwLjIgLTQ3NC40UTI0NTIuMiAtNDM2LjggMjQ4MSAtMzY2LjhMMjM1Mi4yIC0zMjAuOFEyMzM4LjggLTM0OS4xIDIzMTAuMSAtMzY2LjNRMjI4MS40IC0zODMuNCAyMjQ1LjYgLTM4My40UTIyMTAuMiAtMzgzLjQgMjE4My4xIC0zNjYuNVEyMTU2IC0zNDkuNiAyMTQwLjUgLTMxOS40UTIxMjUgLTI4OS4yIDIxMjUgLTI1MFEyMTI1IC0yMTAuOCAyMTQwLjcgLTE4MC45UTIxNTYuNCAtMTUxIDIxODQuMyAtMTMzLjhRMjIxMi4yIC0xMTYuNiAyMjQ3LjYgLTExNi42UTIyODMuMSAtMTE2LjYgMjMxMS42IC0xMzQuOFEyMzQwLjIgLTE1MyAyMzUzLjkgLTE4My41TDI0ODMgLTEzOC4yUTI0NTQuMyAtNjYuMyAyMzkyLjQgLTI3LjJRMjMzMC41IDEyIDIyNTQgMTJaTTEwMTguMiAtMzEzLjJIMTIyOS4yUTEyMjYgLTM0My45IDEyMDkuNCAtMzYyLjZRMTE5Mi44IC0zODEuMyAxMTcwLjQgLTM5MC4xUTExNDggLTM5OC44IDExMjYuNCAtMzk4LjhRMTEwNS43IC0zOTguOCAxMDgxLjkgLTM5MC41UTEwNTguMiAtMzgyLjIgMTA0MC4yIC0zNjMuNVExMDIyLjMgLTM0NC44IDEwMTguMiAtMzEzLjJaIi8+PC9zdmc+" width="76" height="34" alt=""></a>
     </div>
   </div>
 </footer>
