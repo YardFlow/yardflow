@@ -15,10 +15,10 @@
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --primary:#2563EB;--primary-dark:#1D4ED8;--primary-light:#EFF6FF;
-  --accent:#059669;--accent-light:#ECFDF5;
-  --fg:#0F172A;--fg2:#334155;--fg3:#64748B;
-  --bg:#F8FAFC;--surface:#FFFFFF;--border:#E2E8F0;
+  --primary:#2F5D50;--primary-dark:#244A40;--primary-light:#EDF3F0;
+  --accent:#3E8A70;--accent-light:#E6F1EC;
+  --fg:#16232B;--fg2:#3A4850;--fg3:#647179;
+  --bg:#F6F7F7;--surface:#FFFFFF;--border:#E3E7E8;
   --radius:12px;--radius-lg:20px;
 }
 body{font-family:'Plus Jakarta Sans',sans-serif;color:var(--fg);background:var(--surface);overflow-x:hidden}
@@ -39,7 +39,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,
 .nav-cta{display:flex;gap:10px;align-items:center}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 22px;border-radius:var(--radius);font-size:14px;font-weight:700;cursor:pointer;transition:all .2s;border:none;font-family:inherit}
 .btn-primary{background:var(--primary);color:#fff}
-.btn-primary:hover{background:var(--primary-dark);transform:translateY(-1px);box-shadow:0 4px 12px rgba(37,99,235,.3)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-1px);box-shadow:0 4px 12px rgba(47,93,80,.25)}
 .btn-outline{background:transparent;color:var(--fg);border:1.5px solid var(--border)}
 .btn-outline:hover{border-color:var(--primary);color:var(--primary)}
 .btn-lg{padding:14px 32px;font-size:16px;border-radius:var(--radius-lg)}
@@ -47,9 +47,9 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,
 @media(max-width:768px){.nav-links{display:none}.nav-cta .btn-outline{display:none}}
 
 /* ── HERO ── */
-.hero{min-height:100vh;display:flex;align-items:center;padding:120px 5% 80px;background:linear-gradient(135deg,#F0F7FF 0%,#FFFFFF 50%,#F0FDF4 100%);position:relative;overflow:hidden}
-.hero::before{content:'';position:absolute;top:-200px;right:-200px;width:600px;height:600px;background:radial-gradient(circle,rgba(37,99,235,.08) 0%,transparent 70%);border-radius:50%}
-.hero::after{content:'';position:absolute;bottom:-100px;left:-100px;width:400px;height:400px;background:radial-gradient(circle,rgba(5,150,105,.06) 0%,transparent 70%);border-radius:50%}
+.hero{min-height:100vh;display:flex;align-items:center;padding:120px 5% 80px;background:linear-gradient(180deg,#F1F5F3,#FFFFFF);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-200px;right:-200px;width:600px;height:600px;background:none;border-radius:50%}
+.hero::after{content:'';position:absolute;bottom:-100px;left:-100px;width:400px;height:400px;background:none;border-radius:50%}
 .hero-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;position:relative;z-index:1}
 @media(max-width:900px){.hero-inner{grid-template-columns:1fr;gap:48px;text-align:center}}
 .hero-badge{display:inline-flex;align-items:center;gap:6px;background:var(--primary-light);color:var(--primary);font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:20px}
@@ -82,7 +82,7 @@ h1 span{color:var(--primary)}
 .mb-med{background:#FEF2F2;color:#DC2626}
 
 /* ── TRUST BAR ── */
-.trust{background:var(--fg);padding:28px 5%}
+.trust{background:#152925;padding:28px 5%}
 .trust-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:48px;flex-wrap:wrap}
 .trust-item{display:flex;align-items:center;gap:8px;color:rgba(255,255,255,.7);font-size:14px;font-weight:600}
 .trust-item svg{opacity:.5;width:18px;height:18px}
@@ -104,7 +104,7 @@ h2{font-size:42px;font-weight:800;letter-spacing:-.3px;color:var(--fg);margin-bo
 @media(max-width:600px){.features-grid{grid-template-columns:1fr}}
 .feature-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:28px;transition:all .25s}
 .feature-card:hover{box-shadow:0 8px 24px rgba(0,0,0,.08);transform:translateY(-3px);border-color:var(--primary)}
-.feature-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-size:22px}
+.feature-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;background:var(--primary-light);color:var(--primary)}
 .fi-blue{background:var(--primary-light)}
 .fi-green{background:var(--accent-light)}
 .fi-amber{background:#FFFBEB}
@@ -118,7 +118,7 @@ h2{font-size:42px;font-weight:800;letter-spacing:-.3px;color:var(--fg);margin-bo
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;position:relative}
 @media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}
 @media(max-width:500px){.steps{grid-template-columns:1fr}}
-.steps::before{content:'';position:absolute;top:28px;left:10%;right:10%;height:2px;background:linear-gradient(90deg,var(--primary),var(--accent));border-radius:999px;z-index:0}
+.steps::before{content:'';position:absolute;top:28px;left:10%;right:10%;height:2px;background:#C9D8D2;border-radius:999px;z-index:0}
 @media(max-width:900px){.steps::before{display:none}}
 .step{text-align:center;position:relative;z-index:1}
 .step-num{width:56px;height:56px;border-radius:50%;background:var(--primary);color:#fff;font-size:20px;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;border:4px solid var(--surface);box-shadow:0 0 0 2px var(--primary)}
@@ -126,7 +126,7 @@ h2{font-size:42px;font-weight:800;letter-spacing:-.3px;color:var(--fg);margin-bo
 .step-desc{font-size:13px;color:var(--fg3);line-height:1.5}
 
 /* ── PRICING ── */
-.pricing-bg{background:linear-gradient(135deg,#0F172A,#1E293B)}
+.pricing-bg{background:#152925}
 .pricing-bg h2,.pricing-bg .section-label{color:#fff}
 .pricing-bg .section-sub{color:rgba(255,255,255,.6)}
 .pricing-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:800px;margin:0 auto}
@@ -144,7 +144,7 @@ h2{font-size:42px;font-weight:800;letter-spacing:-.3px;color:var(--fg);margin-bo
 .pricing-features{list-style:none;margin-bottom:32px}
 .pricing-features li{display:flex;align-items:center;gap:8px;font-size:14px;color:rgba(255,255,255,.8);padding:7px 0;border-bottom:1px solid rgba(255,255,255,.08)}
 .pricing-features li:last-child{border-bottom:none}
-.pricing-features li::before{content:'✓';color:var(--accent);font-weight:800;flex-shrink:0}
+.pricing-features li::before{content:'✓';color:#8FC2AE;font-weight:800;flex-shrink:0}
 .pricing-card.popular .pricing-features li::before{color:#fff}
 .pricing-btn{display:block;text-align:center;padding:14px;border-radius:var(--radius);font-size:15px;font-weight:700;cursor:pointer;transition:all .2s;text-decoration:none}
 .pricing-btn-outline{background:transparent;border:2px solid rgba(255,255,255,.3);color:#fff}
@@ -159,7 +159,7 @@ h2{font-size:42px;font-weight:800;letter-spacing:-.3px;color:var(--fg);margin-bo
 @media(max-width:900px){.testimonials-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.testimonials-grid{grid-template-columns:1fr}}
 .testimonial-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:28px}
-.stars{color:#F59E0B;font-size:16px;margin-bottom:14px}
+.stars{color:#D6A24A;font-size:16px;margin-bottom:14px}
 .testimonial-text{font-size:15px;color:var(--fg2);line-height:1.65;margin-bottom:20px;font-style:italic}
 .testimonial-author{display:flex;align-items:center;gap:12px}
 .author-av{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;color:#fff;flex-shrink:0}
@@ -178,7 +178,7 @@ h2{font-size:42px;font-weight:800;letter-spacing:-.3px;color:var(--fg);margin-bo
 .faq-item.open .faq-a{max-height:200px;padding:0 24px 20px}
 
 /* ── CTA SECTION ── */
-.cta-section{background:linear-gradient(135deg,var(--primary),#4F46E5);padding:100px 5%;text-align:center}
+.cta-section{background:var(--primary);padding:100px 5%;text-align:center}
 .cta-section h2{color:#fff;margin-bottom:16px}
 .cta-section p{color:rgba(255,255,255,.8);font-size:18px;margin-bottom:40px}
 .cta-buttons{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
@@ -188,7 +188,7 @@ h2{font-size:42px;font-weight:800;letter-spacing:-.3px;color:var(--fg);margin-bo
 .btn-transparent:hover{border-color:#fff;background:rgba(255,255,255,.1)}
 
 /* ── FOOTER ── */
-footer{background:var(--fg);color:rgba(255,255,255,.6);padding:60px 5% 40px}
+footer{background:#152925;color:rgba(255,255,255,.6);padding:60px 5% 40px}
 .footer-inner{max-width:1200px;margin:0 auto}
 .footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px}
 @media(max-width:768px){.footer-top{grid-template-columns:1fr 1fr}}
@@ -211,8 +211,8 @@ footer{background:var(--fg);color:rgba(255,255,255,.6);padding:60px 5% 40px}
 <nav>
   <div class="nav-inner">
     <div class="nav-logo">
-      <svg width="42" height="42" aria-hidden="true" style="flex-shrink:0;color:#1C2F49"><use href="#horse"/></svg>
-      <svg class="yfw" viewBox="0 0 945 100" height="16" role="img" aria-label="YardFlow" style="color:#1C2F49"><use href="#word"/></svg>
+      <svg width="42" height="42" aria-hidden="true" style="flex-shrink:0;color:#16232B"><use href="#horse"/></svg>
+      <svg class="yfw" viewBox="0 0 945 100" height="16" role="img" aria-label="YardFlow" style="color:#16232B"><use href="#word"/></svg>
     </div>
     <div class="nav-links">
       <a href="#features">Features</a>
@@ -243,8 +243,8 @@ footer{background:var(--fg);color:rgba(255,255,255,.6);padding:60px 5% 40px}
     <div class="hero-img">
       <div class="hero-mockup">
         <div class="mockup-header">
-          <svg width="34" height="34" aria-hidden="true" style="flex-shrink:0;color:#1C2F49"><use href="#horse"/></svg>
-          <div><div class="mockup-title">YardFlow Dashboard</div><div style="font-size:11px;color:#64748B">Green Valley Stable</div></div>
+          <svg width="34" height="34" aria-hidden="true" style="flex-shrink:0;color:#16232B"><use href="#horse"/></svg>
+          <div><div class="mockup-title">YardFlow Dashboard</div><div style="font-size:11px;color:#647179">Green Valley Stable</div></div>
         </div>
         <div class="mockup-stats">
           <div class="mockup-stat"><div class="mockup-stat-val">12</div><div class="mockup-stat-label">Total Horses</div></div>
@@ -253,11 +253,11 @@ footer{background:var(--fg);color:rgba(255,255,255,.6);padding:60px 5% 40px}
           <div class="mockup-stat"><div class="mockup-stat-val">8</div><div class="mockup-stat-label">Staff On Site</div></div>
         </div>
         <div class="mockup-card">
-          <div style="font-size:12px;font-weight:700;color:#64748B;margin-bottom:10px">HORSES</div>
-          <div class="mockup-horse-row"><div class="mockup-av" style="background:#1E40AF">TH</div><span class="mockup-horse-name">Thunder</span><span class="mockup-badge mb-active">Active</span></div>
-          <div class="mockup-horse-row"><div class="mockup-av" style="background:#7C3AED">BR</div><span class="mockup-horse-name">Bella Rose</span><span class="mockup-badge mb-active">Active</span></div>
-          <div class="mockup-horse-row"><div class="mockup-av" style="background:#B45309">AP</div><span class="mockup-horse-name">Apollo</span><span class="mockup-badge mb-sale">For Sale</span></div>
-          <div class="mockup-horse-row"><div class="mockup-av" style="background:#9333EA">DY</div><span class="mockup-horse-name">Daisy</span><span class="mockup-badge mb-med">Medical</span></div>
+          <div style="font-size:12px;font-weight:700;color:#647179;margin-bottom:10px">HORSES</div>
+          <div class="mockup-horse-row"><div class="mockup-av" style="background:#DDE8E3;color:#2F5D50">TH</div><span class="mockup-horse-name">Thunder</span><span class="mockup-badge mb-active">Active</span></div>
+          <div class="mockup-horse-row"><div class="mockup-av" style="background:#DDE8E3;color:#2F5D50">BR</div><span class="mockup-horse-name">Bella Rose</span><span class="mockup-badge mb-active">Active</span></div>
+          <div class="mockup-horse-row"><div class="mockup-av" style="background:#DDE8E3;color:#2F5D50">AP</div><span class="mockup-horse-name">Apollo</span><span class="mockup-badge mb-sale">For Sale</span></div>
+          <div class="mockup-horse-row"><div class="mockup-av" style="background:#DDE8E3;color:#2F5D50">DY</div><span class="mockup-horse-name">Daisy</span><span class="mockup-badge mb-med">Medical</span></div>
         </div>
       </div>
     </div>
@@ -285,32 +285,32 @@ footer{background:var(--fg);color:rgba(255,255,255,.6);padding:60px 5% 40px}
     </div>
     <div class="features-grid">
       <div class="feature-card">
-        <div class="feature-icon fi-blue">🐴</div>
+        <div class="feature-icon"><svg width=30 height=30 aria-hidden=true><use href=#horse /></svg></div>
         <div class="feature-title">Horse Management</div>
         <div class="feature-desc">Full profiles with breed, height, cost, vaccination status, livery type, photos and notes. Filter by status in seconds.</div>
       </div>
       <div class="feature-card">
-        <div class="feature-icon fi-green">📅</div>
+        <div class="feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg></div>
         <div class="feature-title">Task Calendar</div>
         <div class="feature-desc">Assign lunging, hacking, grooming and 18 other task types to specific horses and staff. See everything at a glance.</div>
       </div>
       <div class="feature-card">
-        <div class="feature-icon fi-red">🩺</div>
+        <div class="feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg></div>
         <div class="feature-title">Health & Care</div>
         <div class="feature-desc">Track vet visits, dental checks, farrier appointments, vaccinations and health records for every horse in one place.</div>
       </div>
       <div class="feature-card">
-        <div class="feature-icon fi-amber">👥</div>
+        <div class="feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
         <div class="feature-title">Staff Clock In/Out</div>
         <div class="feature-desc">Staff log in with a unique PIN, clock in and out from any device. See who's on site in real time with a full attendance log.</div>
       </div>
       <div class="feature-card">
-        <div class="feature-icon fi-purple">🔐</div>
+        <div class="feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
         <div class="feature-title">Permission Levels</div>
         <div class="feature-desc">Set each staff member as Viewer, Editor or Admin. Viewers can only see data — editors can add and update records.</div>
       </div>
       <div class="feature-card">
-        <div class="feature-icon fi-indigo">📱</div>
+        <div class="feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg></div>
         <div class="feature-title">Works on Any Device</div>
         <div class="feature-desc">Access your yard from any phone, tablet or computer. No app download needed — just open yardflow.pro and log in.</div>
       </div>
@@ -404,7 +404,7 @@ footer{background:var(--fg);color:rgba(255,255,255,.6);padding:60px 5% 40px}
         <div class="stars">★★★★★</div>
         <p class="testimonial-text">"Yard Flow replaced our whiteboards, group chats and spreadsheets overnight. The staff PIN system is brilliant — everyone knows exactly what they're doing each day."</p>
         <div class="testimonial-author">
-          <div class="author-av" style="background:#1E40AF">SR</div>
+          <div class="author-av" style="background:#DDE8E3;color:#2F5D50">SR</div>
           <div><div class="author-name">Sarah Reynolds</div><div class="author-yard">Green Valley Stable</div></div>
         </div>
       </div>
@@ -412,7 +412,7 @@ footer{background:var(--fg);color:rgba(255,255,255,.6);padding:60px 5% 40px}
         <div class="stars">★★★★★</div>
         <p class="testimonial-text">"I can finally see every horse's health history in one place. The appointment reminders mean we never miss a vet visit. Worth every penny."</p>
         <div class="testimonial-author">
-          <div class="author-av" style="background:#059669">TM</div>
+          <div class="author-av" style="background:#DDE8E3;color:#2F5D50">TM</div>
           <div><div class="author-name">Tom Mitchell</div><div class="author-yard">Oakfield Equestrian</div></div>
         </div>
       </div>
@@ -420,7 +420,7 @@ footer{background:var(--fg);color:rgba(255,255,255,.6);padding:60px 5% 40px}
         <div class="stars">★★★★★</div>
         <p class="testimonial-text">"Set up in under an hour. My staff picked it up immediately and the clock in/out feature has made managing hours so much easier. Highly recommend."</p>
         <div class="testimonial-author">
-          <div class="author-av" style="background:#7C3AED">EG</div>
+          <div class="author-av" style="background:#DDE8E3;color:#2F5D50">EG</div>
           <div><div class="author-name">Emma García</div><div class="author-yard">Riverside Stables</div></div>
         </div>
       </div>
@@ -504,7 +504,7 @@ footer{background:var(--fg);color:rgba(255,255,255,.6);padding:60px 5% 40px}
     </div>
     <div class="footer-bottom">
       <span>© 2026 Yard Flow. All rights reserved.</span>
-      <span>Made for horse people, by horse people 🐴</span>
+      <span>Made for horse people, by horse people</span>
       <a class="ej" href="https://ejency.com/?from=yardflow" target="_blank" rel="noopener" aria-label="Made by Ejency, opens in a new tab"><span>Made by</span><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjUwIC03NDcgMzAyNSAxMzU4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkVqZW5jeSI+PHBhdGggZmlsbD0iI2ZmNmIxYSIgZD0iTTE2NyAtNTAwSDU1NUw1MjggLTM4MkgxNDBaTTEyMyAtMzA5SDQyMUwzOTQgLTE5MUg5NlpNNzkgLTExOEg0NjdMNDQwIDBINTJaTTc3MCAtNTAwVjI5MFE3NzAgMzU1LjUgNzQ4LjEgNDE1UTcyNy4yIDQ3MS45IDY4OC45IDUxNi4yUTY1MC43IDU2MC4zIDYwMS4zIDU4NVE1NDkuMyA2MTEgNDk0IDYxMVE0MzcuMSA2MTEgMzY5LjUgNTc1LjZRMzEwLjkgNTQ1IDI1Ni45IDQ5NVEyMDEuOSA0NDQuMSAxNjguMiAzODguM1ExMjggMzIxLjUgMTI4IDI2MlExMjggMjE0LjggMTUxLjIgMTc2LjlRMTcyLjcgMTQxLjUgMjExLjkgMTE4LjZRMjc2LjIgODEgMzc5IDgxSDYxMFYyMDNIMzc5UTMwOS4zIDIwMyAyNzMuNiAyMjMuOVEyNjAuOCAyMzEuMyAyNTUuMyAyNDAuNVEyNTAgMjQ5LjEgMjUwIDI2MlEyNTAgMjg3LjYgMjcyLjcgMzI1LjNRMjk3LjQgMzY2LjMgMzM5LjggNDA1LjVRMzgxLjkgNDQ0LjQgNDI2LjEgNDY3LjVRNDY3LjEgNDg5IDQ5NCA0ODlRNTIwLjUgNDg5IDU0Ni43IDQ3NS45UTU3NC4zIDQ2Mi4xIDU5Ni42IDQzNi4zUTYyMC40IDQwOC45IDYzMy42IDM3Mi44UTY0OCAzMzMuOCA2NDggMjkwVi01MDBINzcwWk04MDggMjAzVjgxSDI2NTEuMUwyNTk5LjkgMjAzWk02MjYgLTY2NGE4MyA4MyAwIDEgMCAxNjYgMGE4MyA4MyAwIDEgMCAtMTY2IDBaIi8+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTExMjQuNSAxMlExMDQ5LjggMTIgOTkyLjIgLTIxLjVROTM0LjYgLTU0LjkgOTAxLjggLTExMy45UTg2OSAtMTcyLjkgODY5IC0yNTBRODY5IC0zMjcuMSA5MDIuNyAtMzg2LjFROTM2LjMgLTQ0NS4xIDk5NS4yIC00NzguNVExMDU0IC01MTIgMTEzMC41IC01MTJRMTE5Ny42IC01MTIgMTI1My40IC00NzcuNlExMzA5LjIgLTQ0My4yIDEzNDIuNyAtMzc2LjVRMTM3Ni4yIC0zMDkuOSAxMzc2LjIgLTIxNEgxMDExLjhRMTAxNi44IC0xNjUuMyAxMDUzLjIgLTEzNi42UTEwODkuNyAtMTA3LjkgMTEzNi42IC0xMDcuOVExMTc2LjggLTEwNy45IDEyMDIuNyAtMTI1LjJRMTIyOC41IC0xNDIuNSAxMjQxLjcgLTE3MEwxMzYzLjcgLTEyMy43UTEzNDMgLTgwLjcgMTMwOC45IC01MC4xUTEyNzQuOCAtMTkuNSAxMjI4LjUgLTMuOFExMTgyLjMgMTIgMTEyNC41IDEyWk0yNjQxIDIwMyAyNzI4LjMgLTYuNCAyNTAyIC01MDBIMjY1Mi4zTDI3OTEuMyAtMTYxTDI5MjQuMyAtNTAwSDMwNzVMMjc4MS4yIDIwM1pNMTQ0Ni44IDBWLTUwMEgxNTc1LjhMMTU4MS4zIC00MzIuOVExNjA1LjcgLTQ3MS4xIDE2NDIuOCAtNDkxLjZRMTY4MCAtNTEyIDE3MjcgLTUxMlExNzg3IC01MTIgMTgyOC42IC00ODcuOVExODcwLjIgLTQ2My43IDE4OTEuOSAtNDEzLjRRMTkxMy41IC0zNjMgMTkxMy4yIC0yODMuNVYwSDE3NzYuNFYtMjU2UTE3NzYuNCAtMzA0LjQgMTc2NS4yIC0zMzEuOFExNzU0IC0zNTkuMSAxNzMzLjkgLTM3MS4xUTE3MTMuOSAtMzgzIDE2ODYuNiAtMzgzLjdRMTYzNi43IC0zODUgMTYxMC4yIC0zNTMuOVExNTgzLjYgLTMyMi44IDE1ODMuNiAtMjYyLjhWMFpNMjI1NCAxMlEyMTc1LjYgMTIgMjExNC43IC0yMS41UTIwNTMuOCAtNTUgMjAxOS40IC0xMTQuM1ExOTg1IC0xNzMuNiAxOTg1IC0yNTBRMTk4NSAtMzI3IDIwMTkuMiAtMzg2UTIwNTMuNCAtNDQ1IDIxMTMuNyAtNDc4LjVRMjE3NCAtNTEyIDIyNTIgLTUxMlEyMzI4LjIgLTUxMiAyMzkwLjIgLTQ3NC40UTI0NTIuMiAtNDM2LjggMjQ4MSAtMzY2LjhMMjM1Mi4yIC0zMjAuOFEyMzM4LjggLTM0OS4xIDIzMTAuMSAtMzY2LjNRMjI4MS40IC0zODMuNCAyMjQ1LjYgLTM4My40UTIyMTAuMiAtMzgzLjQgMjE4My4xIC0zNjYuNVEyMTU2IC0zNDkuNiAyMTQwLjUgLTMxOS40UTIxMjUgLTI4OS4yIDIxMjUgLTI1MFEyMTI1IC0yMTAuOCAyMTQwLjcgLTE4MC45UTIxNTYuNCAtMTUxIDIxODQuMyAtMTMzLjhRMjIxMi4yIC0xMTYuNiAyMjQ3LjYgLTExNi42UTIyODMuMSAtMTE2LjYgMjMxMS42IC0xMzQuOFEyMzQwLjIgLTE1MyAyMzUzLjkgLTE4My41TDI0ODMgLTEzOC4yUTI0NTQuMyAtNjYuMyAyMzkyLjQgLTI3LjJRMjMzMC41IDEyIDIyNTQgMTJaTTEwMTguMiAtMzEzLjJIMTIyOS4yUTEyMjYgLTM0My45IDEyMDkuNCAtMzYyLjZRMTE5Mi44IC0zODEuMyAxMTcwLjQgLTM5MC4xUTExNDggLTM5OC44IDExMjYuNCAtMzk4LjhRMTEwNS43IC0zOTguOCAxMDgxLjkgLTM5MC41UTEwNTguMiAtMzgyLjIgMTA0MC4yIC0zNjMuNVExMDIyLjMgLTM0NC44IDEwMTguMiAtMzEzLjJaIi8+PC9zdmc+" width="76" height="34" alt=""></a>
     </div>
   </div>

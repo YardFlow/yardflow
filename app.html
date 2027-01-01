@@ -18,14 +18,14 @@
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
---primary:#2563EB;--primary-hover:#1D4ED8;--primary-light:#EFF6FF;
+--primary:#2F5D50;--primary-hover:#244A40;--primary-light:#EDF3F0;
 --accent:#059669;--accent-light:#ECFDF5;
 --warning:#D97706;--warning-light:#FFFBEB;
 --danger:#DC2626;--danger-light:#FEF2F2;
 --purple:#7C3AED;--purple-light:#F5F3FF;
---bg:#F8FAFC;--surface:#FFFFFF;--surface2:#F1F5F9;
---fg:#0F172A;--fg2:#334155;--fg3:#64748B;
---border:#E2E8F0;--border2:#CBD5E1;
+--bg:#F6F7F7;--surface:#FFFFFF;--surface2:#F1F3F3;
+--fg:#16232B;--fg2:#3A4850;--fg3:#647179;
+--border:#E3E7E8;--border2:#C9D0D2;
 --shadow:0 1px 3px rgba(0,0,0,.08),0 1px 2px rgba(0,0,0,.05);
 --shadow-md:0 4px 6px -1px rgba(0,0,0,.07),0 2px 4px rgba(0,0,0,.04);
 --shadow-lg:0 10px 15px -3px rgba(0,0,0,.08),0 4px 6px rgba(0,0,0,.04);
@@ -33,13 +33,14 @@
 --sidebar:260px;--header:64px;--transition:all .2s ease;
 }
 .dark{
---bg:#0F172A;--surface:#1E293B;--surface2:#0F172A;
+--primary:#4F8A78;--primary-hover:#5E9A88;
+--bg:#10191E;--surface:#18242B;--surface2:#121C22;
 --fg:#F1F5F9;--fg2:#CBD5E1;--fg3:#94A3B8;
---border:#334155;--border2:#475569;
+--border:#2B3A42;--border2:#42535C;
 --shadow:0 1px 3px rgba(0,0,0,.3),0 1px 2px rgba(0,0,0,.2);
 --shadow-md:0 4px 6px -1px rgba(0,0,0,.3),0 2px 4px rgba(0,0,0,.2);
 --shadow-lg:0 10px 15px -3px rgba(0,0,0,.3),0 4px 6px rgba(0,0,0,.2);
---primary-light:#1E3A5F;--accent-light:#064E3B;--warning-light:#451A03;--danger-light:#450A0A;--purple-light:#2E1065;
+--primary-light:#1F352F;--accent-light:#064E3B;--warning-light:#451A03;--danger-light:#450A0A;--purple-light:#2E1065;
 }
 body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--fg);min-height:100vh;transition:background .3s,color .3s}
 button{cursor:pointer;font-family:inherit;border:none;background:none}
@@ -83,7 +84,7 @@ input,select,textarea{font-family:inherit}
 .header-search{flex:1;max-width:360px;position:relative}
 .header-search input{width:100%;padding:8px 12px 8px 36px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface2);font-size:14px;color:var(--fg);outline:none;transition:var(--transition)}
 .header-search input::placeholder{color:var(--fg3)}
-.header-search input:focus{border-color:var(--primary);background:var(--surface);box-shadow:0 0 0 3px rgba(37,99,235,.1)}
+.header-search input:focus{border-color:var(--primary);background:var(--surface);box-shadow:0 0 0 3px rgba(47,93,80,.14)}
 .search-icon{position:absolute;left:10px;top:50%;transform:translateY(-50%);color:var(--fg3);width:16px;height:16px}
 .header-actions{margin-left:auto;display:flex;align-items:center;gap:8px}
 .icon-btn{width:36px;height:36px;border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;color:var(--fg2);transition:var(--transition);position:relative}
@@ -262,7 +263,7 @@ tr:hover td{background:var(--surface2)}
 .form-group{margin-bottom:16px}
 .form-label{display:block;font-size:13px;font-weight:600;color:var(--fg2);margin-bottom:6px}
 .form-input{width:100%;padding:9px 13px;border:1.5px solid var(--border);border-radius:var(--radius-sm);background:var(--surface);color:var(--fg);font-size:14px;outline:none;transition:var(--transition)}
-.form-input:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(37,99,235,.1)}
+.form-input:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(47,93,80,.14)}
 .form-input::placeholder{color:var(--fg3)}
 .form-select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748B' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:32px}
 .form-err{border-color:var(--danger)!important;box-shadow:0 0 0 3px rgba(220,38,38,.1)!important}
@@ -434,6 +435,73 @@ body.view-only .view-only-badge{display:flex}
 .perm-select{padding:5px 10px;border-radius:6px;border:1.5px solid var(--border);background:var(--surface);color:var(--fg);font-size:13px;font-weight:600;cursor:pointer;outline:none;transition:var(--transition)}
 .perm-select:focus{border-color:var(--primary)}
 .user-mgmt-card{flex-wrap:wrap;gap:10px}
+/* Dashboard */
+.page-title{font-weight:700}.stat-value{font-weight:700}
+.nav-label{text-transform:none;letter-spacing:0;font-size:12px;font-weight:600}
+.nav-badge{background:var(--primary-light);color:var(--primary)}.dark .nav-badge{color:#A9CFC2}
+#sidebarAvatar{background:var(--primary)!important}
+#page-dashboard{padding:28px 32px 40px;max-width:1500px}
+#page-dashboard .card,.d-sum{box-shadow:none}
+.d-actions{display:flex;gap:10px;flex-wrap:wrap}
+.d-code b{font-weight:700;color:var(--fg);letter-spacing:.04em}
+.d-sum{display:grid;grid-template-columns:repeat(4,1fr);background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);margin-bottom:20px}
+.d-sum button{display:block;text-align:left;padding:20px 24px;border-left:1px solid var(--border);color:inherit}
+.d-sum button:first-child{border-left:0}
+.d-sum button:hover .d-k{color:var(--primary)}
+.d-k{display:block;font-size:13px;font-weight:500;color:var(--fg3)}
+.d-v{display:block;font-size:30px;line-height:1.15;font-weight:700;letter-spacing:-.6px;color:var(--fg);margin:6px 0 4px;font-variant-numeric:tabular-nums}
+.d-v small{font-size:16px;font-weight:500;letter-spacing:0;color:var(--fg3)}
+.d-s{display:block;font-size:13px;color:var(--fg3)}.d-s.hot{color:var(--danger);font-weight:600}
+.d-main{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:20px;align-items:start}
+.d-col{display:grid;gap:20px}
+.d-main .card{padding:0}
+.d-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 24px 14px}
+.d-link{font-size:13px;font-weight:600;color:var(--primary);white-space:nowrap}.dark .d-link{color:#A9CFC2}.d-link:hover{text-decoration:underline}
+.d-prog{padding:0 24px 18px}
+.d-bar{display:flex;gap:3px;height:8px}.d-bar i{border-radius:3px;min-width:6px}
+.d-bar .a{background:var(--primary)}.d-bar .b{background:#D6A24A}.d-bar .c{background:var(--border)}
+.d-key{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px;font-size:13px;color:var(--fg3)}
+.d-key span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:7px;background:var(--border2)}
+.d-key .a::before{background:var(--primary)}.d-key .b::before{background:#D6A24A}
+.d-row{display:grid;align-items:center;gap:14px;width:100%;text-align:left;padding:11px 24px;border-top:1px solid var(--border);color:inherit}
+button.d-row:hover{background:var(--surface2)}
+.d-task{min-height:58px;grid-template-columns:46px minmax(0,1fr) 150px 92px}
+.d-time{font-size:13px;font-weight:600;color:var(--fg2);font-variant-numeric:tabular-nums}
+.d-t{display:block;font-size:14px;font-weight:600;color:var(--fg);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.d-m{display:block;font-size:13px;color:var(--fg3);margin-top:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.d-who{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--fg2);white-space:nowrap}
+.d-av{width:30px;height:30px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;overflow:hidden;font-size:11px;font-weight:700;background:var(--primary-light);color:var(--primary)}
+.dark .d-av{color:#A9CFC2}.d-av img{width:100%;height:100%;object-fit:cover}.d-who .d-av{width:24px;height:24px;font-size:9px}.d-av.lg{width:38px;height:38px}
+.d-st{justify-self:end;font-size:12px;font-weight:600;color:var(--fg3);white-space:nowrap}.d-st.go{color:#96690F}.dark .d-st.go{color:#E3B866}.d-st.bad{color:var(--danger)}.dark .d-st.bad,.dark .d-s.hot{color:#F2938A}.d-st.ok{color:var(--primary)}
+.d-side{grid-template-columns:auto minmax(0,1fr) auto;padding:10px 20px}.d-side .d-st{font-weight:500;font-size:13px;font-variant-numeric:tabular-nums}
+.d-col+.d-col .d-head{padding:18px 20px 14px}
+.d-date{width:38px;text-align:center;line-height:1.1}.d-date b{display:block;font-size:18px;font-weight:700;color:var(--fg)}.d-date span{font-size:11px;font-weight:600;color:var(--fg3)}
+.d-none{padding:18px 24px 22px;border-top:1px solid var(--border);font-size:14px;color:var(--fg3)}
+@media(max-width:1100px){.d-main{grid-template-columns:1fr}}
+@media(max-width:767px){#page-dashboard{padding:20px 16px 32px}.d-sum{grid-template-columns:1fr 1fr}.d-sum button{padding:16px}.d-sum button:nth-child(3){border-left:0}.d-sum button:nth-child(n+3){border-top:1px solid var(--border)}.d-v{font-size:26px}.d-head{padding:16px 16px 12px}.d-col+.d-col .d-head{padding:16px 16px 12px}.d-prog{padding:0 16px 16px}.d-row,.d-side{padding:11px 16px}.d-task{grid-template-columns:42px minmax(0,1fr) auto}.d-task .d-who{display:none}}
+.page{padding:28px 32px 40px}.card,.stat-card,.horse-card{box-shadow:none}
+.t-head{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) 110px 124px;gap:16px;padding:0 24px 10px;font-size:13px;color:var(--fg3)}
+.t-row{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) 110px 124px;gap:16px;align-items:center;min-height:62px;padding:10px 24px;border-top:1px solid var(--border)}
+.t-who{display:flex;align-items:center;gap:13px;min-width:0}.t-who>span:last-child{min-width:0}
+.t-in{font-size:14px;color:var(--fg2)}.t-in::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:9px;background:#3E9B7C}
+.t-in.out{color:var(--fg3)}.t-in.out::before{background:var(--border2)}
+.t-hrs{font-size:14px;font-weight:600;color:var(--fg);font-variant-numeric:tabular-nums}.t-hrs.none{font-weight:500;color:var(--fg3)}
+.t-row .btn{justify-self:end;min-width:106px;justify-content:center}
+.r-nav{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--fg2)}.r-nav b{min-width:150px;text-align:center;font-weight:600;color:var(--fg)}
+.r-nav button{width:36px;height:36px;border:1px solid var(--border);border-radius:var(--radius-sm);color:var(--fg2);display:flex;align-items:center;justify-content:center}.r-nav button:hover{background:var(--surface2)}.r-nav svg{width:16px;height:16px}
+#rotaTableWrap{min-width:840px}
+.r-grid{display:grid;grid-template-columns:210px repeat(7,1fr);padding:0 24px 20px;align-items:stretch}
+.r-day{padding:6px 0 10px;text-align:center;font-size:13px;color:var(--fg3)}.r-day b{display:block;font-size:16px;font-weight:600;color:var(--fg)}
+.r-day.now{color:var(--primary);font-weight:600}.r-day.now b{color:var(--primary)}.dark .r-day.now,.dark .r-day.now b{color:#A9CFC2}
+.r-name{display:flex;align-items:center;font-size:14px;font-weight:500;color:var(--fg);border-top:1px solid var(--border);min-height:46px;padding-right:12px;overflow:hidden;white-space:nowrap}
+.r-cell{border-top:1px solid var(--border);padding:5px 3px;display:flex}.r-cell.now{background:color-mix(in srgb,var(--primary-light) 45%,transparent)}
+.r-cell>*{flex:1;min-height:34px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600}
+.r-on{background:#D3E3DC;color:#244A40}.dark .r-on{background:#2C4C43;color:#CBE3DA}.r-on svg,.r-add svg{width:15px;height:15px}button.r-on:hover{background:#C2D7CE}.dark button.r-on:hover{background:#375D52}
+.r-add{border:1px dashed transparent;color:transparent}.r-add:hover,.r-add:focus-visible{border-color:var(--border2);color:var(--fg3)}
+.r-sum{border-top:1px solid var(--border);padding-top:12px;text-align:center;font-size:13px;color:var(--fg3)}.r-sum:first-child,.r-sum.l{text-align:left}
+#page-staff .card{padding:0;margin-top:20px;overflow:hidden}#page-staff .d-sum{margin-bottom:0}
+#page-staff .table-wrap{border:0;border-radius:0;border-top:1px solid var(--border)}#page-staff thead{background:none}#page-staff th{text-transform:none;letter-spacing:0;font-size:13px;font-weight:500;padding:12px 24px}#page-staff td{padding:12px 24px;color:var(--fg2)}
+@media(max-width:767px){.page{padding:20px 16px 32px}.t-head{display:none}.t-row{grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;padding:14px 16px}.t-row .t-who{grid-column:1}.t-row .btn{grid-column:2;grid-row:1}.t-in{padding-left:43px;font-size:13px}.t-hrs{text-align:right;font-size:13px}.r-grid{padding:0 16px 16px;grid-template-columns:130px repeat(7,1fr)}#rotaTableWrap{min-width:640px}#page-staff .d-head{flex-wrap:wrap}#page-staff th,#page-staff td{padding:11px 16px}}
 </style>
 </head>
 <body>
@@ -524,7 +592,7 @@ body.view-only .view-only-badge{display:flex}
 <div id="paywallScreen" style="display:none;position:fixed;inset:0;z-index:1002;background:linear-gradient(135deg,#0F172A,#1E293B);align-items:center;justify-content:center;padding:24px;overflow-y:auto">
   <div style="width:100%;max-width:640px;text-align:center">
     <div style="margin-bottom:32px">
-      <div style="width:64px;height:64px;background:#2563EB;border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-size:28px">🐴</div>
+      <div style="width:64px;height:64px;background:#2F5D50;border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-size:28px">🐴</div>
       <div id="paywallTitle" style="font-size:28px;font-weight:800;color:#fff;margin-bottom:8px">Your free trial has ended</div>
       <div style="font-size:16px;color:rgba(255,255,255,.6);line-height:1.5">Online payments are coming soon. Your horses, staff, tasks and health records are all safe. Email hello@yardflow.pro if you need access.</div>
     </div>
@@ -535,12 +603,12 @@ body.view-only .view-only-badge{display:flex}
         <div style="font-size:13px;color:rgba(255,255,255,.4);margin-bottom:24px">per month</div>
         <span style="display:block;padding:12px;border-radius:10px;background:transparent;border:2px solid rgba(255,255,255,.3);color:#fff;font-size:14px;font-weight:700;text-decoration:none;transition:all .2s">Coming soon</span>
       </div>
-      <div style="background:#2563EB;border:1px solid #2563EB;border-radius:16px;padding:28px;position:relative">
+      <div style="background:#2F5D50;border:1px solid #2F5D50;border-radius:16px;padding:28px;position:relative">
         <div style="position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:#059669;color:#fff;font-size:11px;font-weight:800;padding:3px 12px;border-radius:999px;white-space:nowrap">Best Value</div>
         <div style="font-size:12px;font-weight:700;color:rgba(255,255,255,.7);text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px">Annual</div>
         <div style="font-size:40px;font-weight:800;color:#fff;margin-bottom:4px">£179.99</div>
         <div style="font-size:13px;color:rgba(255,255,255,.7);margin-bottom:24px">per year · save £59</div>
-        <span style="display:block;padding:12px;border-radius:10px;background:#fff;color:#2563EB;font-size:14px;font-weight:700;text-decoration:none">Coming soon</span>
+        <span style="display:block;padding:12px;border-radius:10px;background:#fff;color:#2F5D50;font-size:14px;font-weight:700;text-decoration:none">Coming soon</span>
       </div>
     </div>
     <div style="font-size:12px;color:rgba(255,255,255,.3)">Need help? Contact us at hello@yardflow.pro</div>
@@ -549,7 +617,7 @@ body.view-only .view-only-badge{display:flex}
 </div>
 
 <!-- TRIAL BANNER -->
-<div id="trialBanner" style="display:none;background:linear-gradient(90deg,#2563EB,#4F46E5);color:#fff;padding:10px 24px;text-align:center;font-size:13px;font-weight:600;position:relative;z-index:29">
+<div id="trialBanner" style="display:none;background:#2F5D50;color:#fff;padding:10px 24px;text-align:center;font-size:13px;font-weight:600;position:relative;z-index:29">
   <span id="trialBannerText"></span>
   &nbsp;·&nbsp;
   <span style="color:#fff;font-weight:700">Payments coming soon</span>
@@ -690,59 +758,23 @@ body.view-only .view-only-badge{display:flex}
   <main class="page active" id="page-dashboard">
     <div class="page-header">
       <div>
-        <div class="page-title" id="dashGreeting">Good morning, James 👋</div>
+        <div class="page-title" id="dashGreeting">Good morning</div>
         <div class="page-subtitle" id="dashDate"></div>
       </div>
-      <button class="btn btn-primary edit-only" onclick="openModal('addTask')"><i data-lucide="plus"></i>New Task</button>
-    </div>
-    <div class="stats-grid" id="dashStats">
-      <div class="stat-card" onclick="navigate('horses')">
-        <div class="stat-top"><div><div class="stat-value" id="stat-horses">12</div><div class="stat-label">Total Horses</div></div><div class="stat-icon blue"><i data-lucide="shield"></i></div></div>
-        <div class="stat-sub" id="stat-horses-sub">8 active · 2 for sale</div>
-      </div>
-      <div class="stat-card" onclick="navigate('health')">
-        <div class="stat-top"><div><div class="stat-value" id="dash-appt-val">0</div><div class="stat-label">Upcoming H&amp;C Appointments</div></div><div class="stat-icon amber"><i data-lucide="stethoscope"></i></div></div>
-        <div class="stat-sub" id="dash-appt-sub">None scheduled</div>
-      </div>
-      <div class="stat-card" onclick="navigate('calendar')">
-        <div class="stat-top"><div><div class="stat-value" id="stat-tasks-today">0</div><div class="stat-label">Tasks Due Today</div></div><div class="stat-icon red"><i data-lucide="check-square"></i></div></div>
-        <div class="stat-sub" id="stat-tasks-sub">Loading…</div>
-      </div>
-      <div class="stat-card" onclick="navigate('calendar')">
-        <div class="stat-top"><div><div class="stat-value" id="stat-tasks-open">0</div><div class="stat-label">Open Tasks</div></div><div class="stat-icon green"><i data-lucide="list-checks"></i></div></div>
-        <div class="stat-sub" id="stat-tasks-open-sub">Loading…</div>
+      <div class="d-actions">
+        <button class="btn btn-secondary edit-only d-code" onclick="copyYardCode()" id="copyCodeBtn" title="Copy the code your staff use to log in"><i data-lucide="copy"></i>Yard code <b id="yardCodeDisplay">—</b></button>
+        <button class="btn btn-primary edit-only" onclick="openModal('addTask')"><i data-lucide="plus"></i>New task</button>
       </div>
     </div>
-    <div class="card section-mb edit-only" style="background:var(--primary-light);border:1.5px solid var(--primary)">
-      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px">
-        <div>
-          <div style="font-size:12px;font-weight:700;color:var(--primary);text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px">Your Yard Code</div>
-          <div style="font-size:32px;font-weight:800;color:var(--primary);letter-spacing:.15em;font-family:monospace" id="yardCodeDisplay">—</div>
-          <div style="font-size:12px;color:var(--fg3);margin-top:4px">Share this code with your staff so they can log in</div>
-        </div>
-        <button onclick="copyYardCode()" class="btn btn-secondary btn-sm" id="copyCodeBtn"><i data-lucide="copy"></i>Copy Code</button>
+    <div class="d-sum" id="dashSummary"></div>
+    <div class="d-main">
+      <div class="d-col">
+        <section class="card"><div class="d-head"><div class="card-title">Today's tasks</div><button class="d-link" onclick="navigate('calendar')">Open calendar</button></div><div id="dashTasks"></div></section>
+        <section class="card"><div class="d-head"><div class="card-title">Horses to keep an eye on</div><button class="d-link" onclick="navigate('horses')">All horses</button></div><div id="dashWatch"></div></section>
       </div>
-    </div>
-    <div class="grid-2 section-mb">
-      <div class="card">
-        <div class="card-header"><div><div class="card-title">Horse Status</div><div class="card-subtitle">Current breakdown</div></div></div>
-        <div class="chart-wrap"><canvas id="statusChart"></canvas></div>
-      </div>
-      <div class="card">
-        <div class="card-header"><div class="card-title">Task Overview</div><button class="btn btn-secondary btn-sm" onclick="navigate('calendar')">Open calendar</button></div>
-        <div class="chart-wrap"><canvas id="taskChart"></canvas></div>
-      </div>
-    </div>
-    <div class="grid-2">
-      <div class="card">
-        <div class="card-header"><div class="card-title">Upcoming Tasks</div><button class="btn btn-secondary btn-sm" onclick="navigate('calendar')">Calendar</button></div>
-        <div class="upcoming-list" id="dashUpcoming"></div>
-      </div>
-      <div class="card">
-        <div class="card-header"><div class="card-title">Recent Activity</div></div>
-        <div class="activity-list" id="dashActivity">
-          <div style="text-align:center;padding:20px;color:var(--fg3);font-size:13px">Activity will appear here as your team uses Yard Flow</div>
-        </div>
+      <div class="d-col">
+        <section class="card"><div class="d-head"><div class="card-title">On the yard now</div><button class="d-link" onclick="navigate('staff')">Staff</button></div><div id="dashStaff"></div></section>
+        <section class="card"><div class="d-head"><div class="card-title">Coming up</div><button class="d-link" onclick="navigate('health')">Health &amp; Care</button></div><div id="dashAppts"></div></section>
       </div>
     </div>
   </main>
@@ -848,31 +880,31 @@ body.view-only .view-only-badge{display:flex}
   <main class="page" id="page-staff">
     <div class="page-header">
       <div><div class="page-title">Staff</div><div class="page-subtitle" id="staffSubtitle">Clock in &amp; out, track attendance</div></div>
-      <button class="btn btn-primary edit-only" onclick="openModal('addStaff')"><i data-lucide="user-plus"></i>Add Staff</button>
+      <button class="btn btn-primary edit-only" onclick="openModal('addStaff')"><i data-lucide="user-plus"></i>Add staff</button>
     </div>
-    <div class="stats-grid" id="staffStats"></div>
-    <div class="staff-grid" id="staffGrid"></div>
+    <div class="d-sum" id="staffStats"></div>
+
+    <section class="card">
+      <div class="d-head"><div class="card-title">Team today</div></div>
+      <div class="t-head"><span>Name</span><span>Status</span><span>Hours today</span><span></span></div>
+      <div id="staffGrid"></div>
+    </section>
 
     <!-- Staff Rota -->
-    <div class="card" style="margin-top:24px;padding:0;overflow:hidden">
-      <div class="card-header" style="padding:14px 16px;border-bottom:1px solid var(--border)">
-        <div class="card-title">Weekly Rota</div>
-        <button class="btn btn-primary btn-sm edit-only" onclick="openModal('addRota')"><i data-lucide="plus"></i>Add Shift</button>
+    <section class="card">
+      <div class="d-head"><div class="card-title">Weekly rota</div>
+        <div class="r-nav"><button onclick="rotaWeekOffset(-1)" aria-label="Previous week"><i data-lucide="chevron-left"></i></button><b id="rotaWeekLabel"></b><button onclick="rotaWeekOffset(1)" aria-label="Next week"><i data-lucide="chevron-right"></i></button></div>
       </div>
-      <div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
-        <div id="rotaTableWrap"></div>
-      </div>
-    </div>
+      <div style="overflow-x:auto;-webkit-overflow-scrolling:touch"><div id="rotaTableWrap"></div></div>
+    </section>
 
-    <div class="card" style="margin-top:24px">
-      <div class="card-header"><div class="card-title">Today's Attendance Log</div><button class="btn btn-secondary btn-sm" onclick="exportLog()"><i data-lucide="download"></i>Export</button></div>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Staff Member</th><th>Role</th><th>Action</th><th>Time</th><th>Duration</th></tr></thead>
-          <tbody id="clockLogTbody"></tbody>
-        </table>
-      </div>
-    </div>
+    <section class="card">
+      <div class="d-head"><div class="card-title">Today's attendance</div><button class="d-link" onclick="exportLog()">Export</button></div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Name</th><th>Role</th><th>What happened</th><th>Time</th><th>Worked</th></tr></thead>
+        <tbody id="clockLogTbody"></tbody>
+      </table></div>
+    </section>
   </main>
 
   <!-- SETTINGS -->
@@ -1383,7 +1415,7 @@ async function loadYardData(yardId) {
     sb.from('horses').select('id,name,breed,age,gender,height,cost,status,livery,vaccinated,owner_name,notes,color,dob,vac_due,yard_id').eq('yard_id', yardId).order('name'),
     sb.from('tasks').select('*').eq('yard_id', yardId).order('due_date'),
     sb.from('health_records').select('*').eq('yard_id', yardId).order('record_date', {ascending:false}),
-    sb.from('clock_events').select('*').eq('yard_id', yardId).order('event_time', {ascending:false}).limit(100),
+    sb.from('clock_events').select('*').eq('yard_id', yardId).order('event_time', {ascending:false}).limit(1000),
     sb.from('appointments').select('*').eq('yard_id', yardId).order('appointment_date'),
     sb.from('feed_tables').select('*').eq('yard_id', yardId),
     sb.from('shopping_items').select('*').eq('yard_id', yardId).order('created_at', {ascending:false}),
@@ -2306,40 +2338,62 @@ function renderDayPanel(ds) {
 }
 
 // ─── DASHBOARD STATS ───────────────────────────────────────────────────────────
-function updateDashStats() {
-  const todayStr = new Date().toISOString().split('T')[0];
-  const todayTasks = tasks.filter(t => t.due === todayStr && t.status !== 'done');
-  const openTasks = tasks.filter(t => t.status !== 'done');
-  document.getElementById('stat-horses').textContent = horses.length;
-  // Update appointment stat
-  const today2 = new Date(); today2.setHours(0,0,0,0);
-  const upcomingAppts = appointments.filter(a => new Date(a.date+'T00:00:00') >= today2);
-  if (document.getElementById('dash-appt-val')) document.getElementById('dash-appt-val').textContent = upcomingAppts.length;
-  if (document.getElementById('dash-appt-sub')) {
-    if (!upcomingAppts.length) { document.getElementById('dash-appt-sub').textContent = 'None scheduled'; }
-    else {
-      const next = upcomingAppts.sort((a,b)=>a.date.localeCompare(b.date))[0];
-      const diff = Math.round((new Date(next.date+'T00:00:00')-today2)/(1000*60*60*24));
-      document.getElementById('dash-appt-sub').textContent = diff===0?'One today!':diff===1?'Next tomorrow':'Next in '+diff+' days';
-    }
-  }
-  const active = horses.filter(h=>h.status==='active').length;
-  const forSale = horses.filter(h=>h.status==='for_sale').length;
-  document.getElementById('stat-horses-sub').textContent = `${active} active · ${forSale} for sale`;
-  document.getElementById('stat-tasks-today').textContent = todayTasks.length;
-  const urgent = todayTasks.filter(t=>t.priority==='urgent').length;
-  document.getElementById('stat-tasks-sub').textContent = urgent ? `${urgent} urgent` : 'None urgent today';
-  document.getElementById('stat-tasks-open').textContent = openTasks.length;
-  const todoCount = tasks.filter(t=>t.status==='todo').length;
-  document.getElementById('stat-tasks-open-sub').textContent = `${todoCount} to do · ${openTasks.length-todoCount} in progress`;
+const dEsc = (v) => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dDays = (iso) => Math.round((new Date(iso+'T00:00:00') - new Date(new Date().setHours(0,0,0,0))) / 864e5);
+const dWhen = (n) => n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : `In ${n} days`;
+const dAvatar = (name, pic, big) => `<span class="d-av${big?' lg':''}">${pic ? `<img src="${dEsc(pic)}" alt="">` : dEsc(initials(name||''))}</span>`;
 
-  // Upcoming tasks list
-  const upcoming = tasks.filter(t=>t.status!=='done').sort((a,b)=>a.due.localeCompare(b.due)).slice(0,5);
-  document.getElementById('dashUpcoming').innerHTML = upcoming.map(t=>`
-    <div class="upcoming-item" onclick="navigate('calendar')">
-      <div class="up-left"><div class="up-title">${t.title}${t.horse?' — '+t.horse:''}</div><div class="up-sub">${fmtDate(t.due)}${t.assignee?' · '+t.assignee:''}</div></div>
-      <span class="badge ${PRIORITY_BADGE[t.priority]}">${t.priority}</span>
-    </div>`).join('') || '<div style="color:var(--fg3);font-size:13px;padding:12px 0">No upcoming tasks 🎉</div>';
+function updateDashStats() {
+  const el = (id) => document.getElementById(id);
+  if (!el('dashSummary')) return;
+  const today = dateKey(new Date());
+  const due = tasks.filter(t => t.due === today || (t.due && t.due < today && t.status !== 'done'));
+  const open = due.filter(t => t.status !== 'done');
+  const done = due.length - open.length, doing = open.filter(t => t.status === 'in_progress').length, todo = open.length - doing;
+  const urgent = open.filter(t => t.priority === 'urgent').length, late = open.filter(t => t.due < today).length;
+  const inNow = staff.filter(x => x.clockedIn).sort((a,b) => (a.clockInTime||0) - (b.clockInTime||0));
+  const appts = appointments.filter(a => a.date >= today).sort((a,b) => a.date.localeCompare(b.date));
+  const next = appts[0], active = horses.filter(h => h.status === 'active').length;
+  const box = (page, k, v, sub, hot) => `<button onclick="navigate('${page}')"><span class="d-k">${k}</span><span class="d-v">${v}</span><span class="d-s${hot?' hot':''}">${sub}</span></button>`;
+  el('dashSummary').innerHTML =
+    box('horses', 'Horses', horses.length, `${active} active`) +
+    box('calendar', 'Tasks left today', open.length, late ? `${late} overdue` : urgent ? `${urgent} urgent` : 'Nothing urgent', late || urgent) +
+    box('staff', 'Staff on the yard', `${inNow.length} <small>of ${staff.length}</small>`, inNow.length ? 'Clocked in now' : 'Nobody clocked in') +
+    box('health', 'Next appointment', next ? fmtDate(next.date) : 'None', next ? `${dEsc(next.type)} for ${dEsc(next.horse)}` : 'Nothing booked');
+
+  const order = { in_progress: 0, todo: 1, done: 2 };
+  const list = [...due].sort((a,b) => (order[a.status] - order[b.status]) || a.due.localeCompare(b.due) || (a.task_time||'99').localeCompare(b.task_time||'99'));
+  const show = list.slice(0, 6);
+  const label = (t) => t.status === 'done' ? ['ok','Done'] : t.due < today ? ['bad','Overdue'] : t.priority === 'urgent' ? ['bad','Urgent'] : t.status === 'in_progress' ? ['go','In progress'] : ['','To do'];
+  el('dashTasks').innerHTML = !due.length ? `<div class="d-none">No tasks for today.</div>` : `
+    <div class="d-prog"><div class="d-bar">${[['a',done],['b',doing],['c',todo]].filter(x=>x[1]).map(x=>`<i class="${x[0]}" style="flex:${x[1]}"></i>`).join('')}</div>
+      <div class="d-key"><span class="a">${done} done</span><span class="b">${doing} in progress</span><span>${todo} to do</span></div></div>` +
+    show.map(t => { const [c, l] = label(t); return `<button class="d-row d-task" onclick="navigate('calendar')">
+      <span class="d-time">${dEsc((t.task_time||'').slice(0,5)) || 'Any'}</span>
+      <span><span class="d-t">${dEsc(t.title)}</span>${t.horse ? `<span class="d-m">${dEsc(t.horse)}</span>` : ''}</span>
+      <span class="d-who">${t.assignee ? dAvatar(t.assignee) + dEsc(t.assignee) : 'Unassigned'}</span>
+      <span class="d-st ${c}">${l}</span></button>`; }).join('') +
+    (list.length > show.length ? `<button class="d-row" onclick="navigate('calendar')"><span class="d-link">${list.length - show.length} more today</span></button>` : '');
+
+  const watch = horses.filter(h => h.status !== 'retired').map(h => {
+    const n = h.vac_due ? dDays(h.vac_due) : null;
+    if (h.status === 'medical') return [0, h, 'bad', 'Medical', (healthRecords.find(r => r.horse === h.name)||{}).desc || 'Under treatment'];
+    if (!h.vaccinated || (n !== null && n < 0)) return [1, h, 'bad', 'Overdue', 'Vaccination not up to date'];
+    if (n !== null && n <= 30) return [2 + n, h, 'go', dWhen(n), 'Vaccination due'];
+  }).filter(Boolean).sort((a,b) => a[0] - b[0]);
+  el('dashWatch').innerHTML = watch.slice(0, 3).map(([, h, c, l, why]) => `<button class="d-row d-side" style="padding-left:24px;padding-right:24px" onclick="showHorse('${h.id}')">
+      ${dAvatar(h.name, h.profile_pic, true)}<span><span class="d-t">${dEsc(h.name)}</span><span class="d-m">${dEsc(why)}</span></span><span class="d-st ${c}" style="font-weight:600">${l}</span></button>`).join('')
+    || `<div class="d-none">Every horse is well and up to date.</div>`;
+
+  el('dashStaff').innerHTML = inNow.slice(0, 6).map(x => `<button class="d-row d-side" onclick="navigate('staff')">
+      ${dAvatar(x.name)}<span><span class="d-t">${dEsc(x.name)}</span><span class="d-m">${dEsc(x.role)}</span></span><span class="d-st">${x.clockInTime ? 'Since ' + inSince(x) : ''}</span></button>`).join('') +
+    (inNow.length > 6 ? `<button class="d-row" style="padding-left:20px" onclick="navigate('staff')"><span class="d-link">${inNow.length - 6} more clocked in</span></button>` : '')
+    || `<div class="d-none">Nobody is clocked in.</div>`;
+
+  el('dashAppts').innerHTML = appts.slice(0, 4).map(a => `<button class="d-row d-side" onclick="navigate('health')">
+      <span class="d-date"><b>${parseInt(a.date.slice(8))}</b><span>${fmtDate(a.date).split(' ')[1]}</span></span>
+      <span><span class="d-t">${dEsc(a.type)}</span><span class="d-m">${dEsc(a.horse)}${a.provider ? `, ${dEsc(a.provider)}` : ''}</span></span><span class="d-st">${dWhen(dDays(a.date))}</span></button>`).join('')
+    || `<div class="d-none">No appointments booked.</div>`;
 }
 
 function updateNavBadges() {}
@@ -2350,6 +2404,7 @@ function chartColors() {
 }
 
 function initCharts() {
+  if (!document.getElementById('statusChart')) return; // the dashboard no longer has charts
   if (charts.status) charts.status.destroy();
   if (charts.task) charts.task.destroy();
   const cc = chartColors();
@@ -2407,100 +2462,96 @@ function fmtElapsed(ms) {
   return h > 0 ? `${h}h ${m}m` : `${m}m`;
 }
 
-function clockIn(id) {
-  const s = staff.find(x=>x.id===id);
-  if (!s || s.clockedIn) return;
-  s.clockedIn = true;
-  s.clockInTime = Date.now();
-  const now = new Date();
-  clockLog.unshift({staffId:id,name:s.name,role:s.role,color:s.color,action:'in',time:now});
-  // persist
-  sb.from('yard_members').update({clocked_in:true, clock_in_time:now.toISOString()}).eq('id',id);
-  sb.from('clock_events').insert({yard_id:currentYardId,member_id:id,member_name:s.name,member_role:s.role,member_color:s.color,action:'in',event_time:now.toISOString()});
-  renderStaff(); renderClockLog(); updateStaffBadge();
-  showToast(`${s.name} clocked in`);
+// Hours come from today's clock events, so they start again at midnight by themselves
+const midnight = () => new Date().setHours(0,0,0,0);
+function doneToday(id) {
+  const from = midnight(); let started = null, total = 0;
+  clockLog.filter(e => e.staffId === id).sort((a,b) => a.time - b.time).forEach(e => {
+    if (e.action === 'in') started = +e.time;
+    else if (started !== null) { total += Math.max(0, +e.time - Math.max(started, from)); started = null; }
+  });
+  return total;
+}
+const openToday = (s) => s.clockedIn && s.clockInTime ? Math.max(0, Date.now() - Math.max(s.clockInTime, midnight())) : 0;
+const inSince = (s) => (s.clockInTime < midnight() ? fmtDate(dateKey(new Date(s.clockInTime))) + ', ' : '') + fmtTime(new Date(s.clockInTime));
+
+async function saveClock(s, action, now, duration) {
+  const member = action === 'in' ? { clocked_in:true, clock_in_time:now.toISOString() } : { clocked_in:false, clock_in_time:null, total_today:Math.round(s.totalToday) };
+  const ev = await sb.from('clock_events').insert({ yard_id:currentYardId, member_id:s.id, member_name:s.name, member_role:s.role, member_color:s.color, action, event_time:now.toISOString(), ...(duration ? { duration } : {}) }).select('id').single();
+  if (ev.error) return ev.error;
+  const up = await sb.from('yard_members').update(member).eq('id', s.id).select('id');
+  const error = up.error || (up.data && !up.data.length ? { message:'this login cannot change staff hours' } : null);
+  if (error && ev.data) await sb.from('clock_events').delete().eq('id', ev.data.id); // never leave half a save
+  return error;
 }
 
-function clockOut(id) {
-  const s = staff.find(x=>x.id===id);
-  if (!s || !s.clockedIn) return;
-  const elapsed = Date.now() - s.clockInTime;
-  s.totalToday += elapsed;
-  s.clockedIn = false;
-  const dur = fmtElapsed(elapsed);
-  const now = new Date();
-  clockLog.unshift({staffId:id,name:s.name,role:s.role,color:s.color,action:'out',time:now,duration:dur});
-  s.clockInTime = null;
-  // persist
-  sb.from('yard_members').update({clocked_in:false, clock_in_time:null, total_today:s.totalToday}).eq('id',id);
-  sb.from('clock_events').insert({yard_id:currentYardId,member_id:id,member_name:s.name,member_role:s.role,member_color:s.color,action:'out',event_time:now.toISOString(),duration:dur});
-  renderStaff(); renderClockLog(); updateStaffBadge();
-  showToast(`${s.name} clocked out — ${dur} today`,'info');
+async function clockChange(id, action) {
+  const s = staff.find(x => x.id === id);
+  if (!s || s.saving || s.clockedIn === (action === 'in')) return;
+  const was = { clockedIn:s.clockedIn, clockInTime:s.clockInTime }, now = new Date();
+  const dur = action === 'out' ? fmtElapsed(now - s.clockInTime) : '';
+  const entry = { staffId:id, name:s.name, role:s.role, color:s.color, action, time:now, duration:dur };
+  const show = () => { s.totalToday = doneToday(id); renderStaff(); renderClockLog(); updateStaffBadge(); };
+  s.saving = true; s.clockedIn = action === 'in'; s.clockInTime = action === 'in' ? +now : null;
+  clockLog.unshift(entry); show();
+  let error; try { error = await saveClock(s, action, now, dur); } catch (e) { error = e; }
+  s.saving = false;
+  if (error) {
+    Object.assign(s, was); clockLog = clockLog.filter(e => e !== entry); show();
+    showToast(`${s.name} was not clocked ${action}. Check your connection and try again. (${error.message || error})`, 'error');
+  } else { show(); showToast(action === 'in' ? `${s.name} clocked in` : `${s.name} clocked out after ${dur}`, action === 'in' ? 'success' : 'info'); }
 }
+const clockIn = (id) => clockChange(id, 'in'), clockOut = (id) => clockChange(id, 'out');
 
 function renderStaff() {
-  const now = Date.now();
+  const today = dateKey(new Date());
   const inCount = staff.filter(s=>s.clockedIn).length;
-  document.getElementById('staffSubtitle').textContent = `${inCount} of ${staff.length} staff currently clocked in`;
+  document.getElementById('staffSubtitle').textContent = 'Hours, rota and who is on the yard';
+  staff.forEach(s => { s.totalToday = doneToday(s.id); });
+  const totalMs = staff.reduce((acc,s) => acc + s.totalToday + openToday(s), 0);
+  const onRota = new Set(rotaShifts.filter(r=>r.day===today).map(r=>r.staff));
+  const late = staff.filter(s=>onRota.has(s.name) && !s.clockedIn && !s.totalToday).length;
+  const box = (k, v, sub, hot) => `<button style="cursor:default" tabindex="-1"><span class="d-k" style="color:var(--fg3)">${k}</span><span class="d-v">${v}</span><span class="d-s${hot?' hot':''}">${sub}</span></button>`;
+  document.getElementById('staffStats').innerHTML =
+    box('On the yard', `${inCount} <small>of ${staff.length}</small>`, 'Clocked in now') +
+    box('On the rota today', onRota.size, late ? `${late} not in yet` : onRota.size ? 'Everyone is in' : 'Nobody booked', late) +
+    box('Hours today', fmtElapsed(totalMs), 'Whole team') +
+    box('Shifts this week', rotaShifts.filter(r=>{const m=getWeekMonday(new Date()),e=new Date(m);e.setDate(e.getDate()+7);return r.day>=dateKey(m)&&r.day<dateKey(e);}).length, 'On the rota');
 
-  // Stats
-  const totalMs = staff.reduce((acc,s)=>acc+(s.clockedIn?(now-s.clockInTime)+s.totalToday:s.totalToday),0);
-  const avgMs = staff.length ? totalMs/staff.length : 0;
-  document.getElementById('staffStats').innerHTML = `
-    <div class="stat-card"><div class="stat-top"><div><div class="stat-value">${staff.length}</div><div class="stat-label">Total Staff</div></div><div class="stat-icon blue"><i data-lucide="users"></i></div></div></div>
-    <div class="stat-card"><div class="stat-top"><div><div class="stat-value" style="color:var(--accent)">${inCount}</div><div class="stat-label">Currently In</div></div><div class="stat-icon green"><i data-lucide="log-in"></i></div></div></div>
-    <div class="stat-card"><div class="stat-top"><div><div class="stat-value">${staff.length-inCount}</div><div class="stat-label">Not on Site</div></div><div class="stat-icon amber"><i data-lucide="log-out"></i></div></div></div>
-    <div class="stat-card"><div class="stat-top"><div><div class="stat-value">${fmtElapsed(totalMs)}</div><div class="stat-label">Total Hours Today</div></div><div class="stat-icon purple"><i data-lucide="clock"></i></div></div></div>`;
-
-  // Cards
   document.getElementById('staffGrid').innerHTML = staff.map(s => {
-    const elapsed = s.clockedIn ? now - s.clockInTime : 0;
-    const todayTotal = s.totalToday + elapsed;
-    return `<div class="staff-card${s.clockedIn?' clocked-in':''}">
-      <div class="staff-top">
-        <div class="staff-avatar" style="background:${s.color}">
-          ${initials(s.name)}
-          <div class="staff-status-dot ${s.clockedIn?'ssd-in':'ssd-out'}"></div>
-        </div>
-        <div><div class="staff-name">${s.name}</div><div class="staff-role">${s.role}</div></div>
-      </div>
-      <div class="staff-time-row">
-        <i data-lucide="clock"></i>
-        ${s.clockedIn
-          ? `Clocked in at ${fmtTime(new Date(s.clockInTime))} — <span class="staff-elapsed">${fmtElapsed(elapsed)}</span>`
-          : todayTotal > 0
-            ? `Today: ${fmtElapsed(todayTotal)}`
-            : `<span style="color:var(--fg3)">Not clocked in</span>`}
-      </div>
-      <div class="staff-actions">
-        ${s.clockedIn
-          ? `<button class="btn btn-clockout btn-sm" onclick="clockOut('${s.id}')"><i data-lucide="log-out"></i>Clock Out</button>`
-          : `<button class="btn btn-clockin btn-sm" onclick="clockIn('${s.id}')"><i data-lucide="log-in"></i>Clock In</button>`}
-        ${todayTotal > 0 ? `<span style="font-size:12px;color:var(--fg3);display:flex;align-items:center;margin-left:4px">Total: ${fmtElapsed(todayTotal)}</span>` : ''}
-      </div>
+    const total = s.totalToday + openToday(s);
+    return `<div class="t-row">
+      <div class="t-who">${dAvatar(s.name)}<span><span class="d-t">${dEsc(s.name)}</span><span class="d-m">${dEsc(s.role)}</span></span></div>
+      ${s.clockedIn
+        ? `<button class="btn btn-secondary btn-sm" style="order:4" ${s.saving?'disabled':''} onclick="clockOut('${s.id}')">Clock out</button>`
+        : `<button class="btn btn-primary btn-sm" style="order:4" ${s.saving?'disabled':''} onclick="clockIn('${s.id}')">Clock in</button>`}
+      <span class="t-in${s.clockedIn?'':' out'}">${s.clockedIn ? 'In since ' + inSince(s) : total > 0 ? 'Clocked out' : 'Not in'}</span>
+      <span class="t-hrs${total>0?'':' none'}">${total > 0 ? fmtElapsed(total) : 'None yet'}</span>
     </div>`;
-  }).join('');
+  }).join('') || `<div class="d-none">No staff added yet.</div>`;
   lucide.createIcons();
 }
 
 function renderClockLog() {
   const tbody = document.getElementById('clockLogTbody');
-  if (!clockLog.length) {
-    tbody.innerHTML = `<tr><td colspan="5" style="text-align:center;color:var(--fg3);padding:24px">No clock events today</td></tr>`;
+  const log = clockLog.filter(e => e.time >= midnight());
+  if (!log.length) {
+    tbody.innerHTML = `<tr><td colspan="5" style="color:var(--fg3)">Nobody has clocked in yet today.</td></tr>`;
     return;
   }
-  tbody.innerHTML = clockLog.map(e => `
+  tbody.innerHTML = log.map(e => `
     <tr>
-      <td><div class="td-horse"><div class="td-av" style="background:${e.color}">${initials(e.name)}</div>${e.name}</div></td>
-      <td>${e.role}</td>
-      <td class="log-action-${e.action}">${e.action==='in'?'▲ Clocked In':'▼ Clocked Out'}</td>
-      <td>${fmtTime(e.time)}</td>
-      <td style="font-weight:600;color:var(--fg)">${e.duration||'—'}</td>
+      <td style="font-weight:600;color:var(--fg)">${dEsc(e.name)}</td>
+      <td>${dEsc(e.role)}</td>
+      <td>${e.action==='in'?'Clocked in':'Clocked out'}</td>
+      <td style="font-variant-numeric:tabular-nums">${fmtTime(e.time)}</td>
+      <td style="font-variant-numeric:tabular-nums">${e.duration ? dEsc(e.duration) : ''}</td>
     </tr>`).join('');
 }
 
 function updateStaffBadge() {
   document.getElementById('badge-staff').textContent = staff.filter(s=>s.clockedIn).length;
+  if (currentPage === 'dashboard') updateDashStats();
 }
 
 function addStaff() {
@@ -2532,7 +2583,7 @@ function addStaff() {
 
 function exportLog() {
   if (!clockLog.length) { showToast('No log entries to export','info'); return; }
-  const rows = ['Staff,Role,Action,Time,Duration',...clockLog.map(e=>`${e.name},${e.role},${e.action==='in'?'Clock In':'Clock Out'},${fmtTime(e.time)},${e.duration||''}`)];
+  const rows = ['Staff,Role,Date,Action,Time,Duration',...clockLog.map(e=>`${e.name},${e.role},${dateKey(e.time)},${e.action==='in'?'Clock In':'Clock Out'},${fmtTime(e.time)},${e.duration||''}`)];
   const blob = new Blob([rows.join('\n')],{type:'text/csv'});
   const a = document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='attendance-log.csv'; a.click();
   showToast('Log exported');
@@ -2572,7 +2623,7 @@ function applyPermissions() {
     const now = new Date();
     const hour = now.getHours();
     const greet = hour < 12 ? 'Good morning' : hour < 17 ? 'Good afternoon' : 'Good evening';
-    document.getElementById('dashGreeting').textContent = `${greet}, ${currentUser.name.split(' ')[0]} 👋`;
+    document.getElementById('dashGreeting').textContent = `${greet}, ${currentUser.name.split(' ')[0]}`;
   }
 }
 
@@ -2982,7 +3033,7 @@ function copyYardCode() {
   navigator.clipboard.writeText(currentYardCode).then(() => {
     showToast('Yard code copied: ' + currentYardCode);
     const btn = document.getElementById('copyCodeBtn');
-    if (btn) { btn.innerHTML = '<i data-lucide="check"></i>Copied!'; lucide.createIcons(); setTimeout(()=>{ btn.innerHTML = '<i data-lucide="copy"></i>Copy Code'; lucide.createIcons(); }, 2000); }
+    if (btn) { const was = btn.innerHTML; btn.innerHTML = '<i data-lucide="check"></i>Copied'; lucide.createIcons(); setTimeout(()=>{ btn.innerHTML = was; lucide.createIcons(); }, 2000); }
   }).catch(() => showToast('Code: ' + currentYardCode));
 }
 
@@ -3153,49 +3204,44 @@ function dateKey(d) {
   return `${y}-${m}-${day}`;
 }
 
+let rotaRows = [];
 function renderRota() {
   const wrap = document.getElementById('rotaTableWrap');
   if (!wrap) return;
-  const ce = canEdit();
-  const todayKey = dateKey(new Date());
-  const days = Array.from({length:7}, (_, i) => {
-    const d = new Date(rotaWeekStart);
-    d.setDate(rotaWeekStart.getDate() + i);
-    return d;
+  const ce = canEdit(), todayKey = dateKey(new Date());
+  const days = Array.from({length:7}, (_, i) => { const d = new Date(rotaWeekStart); d.setDate(d.getDate() + i); return d; });
+  const keys = days.map(dateKey), dm = (d) => d.toLocaleDateString('en-GB', {day:'numeric', month:'short'});
+  document.getElementById('rotaWeekLabel').textContent = `${dm(days[0])} to ${dm(days[6])}`;
+  // Anyone on this week's rota who has since left the team still shows
+  rotaRows = [...new Set([...users.map(u => u.name), ...rotaShifts.filter(r => keys.includes(r.day)).map(r => r.staff)])];
+  let html = `<div></div>` + days.map((d, i) => `<div class="r-day${keys[i]===todayKey?' now':''}">${['Mon','Tue','Wed','Thu','Fri','Sat','Sun'][i]}<b>${d.getDate()}</b></div>`).join('');
+  rotaRows.forEach((name, n) => {
+    html += `<div class="r-name">${dEsc(name)}</div>` + keys.map((k) => {
+      const on = rotaShifts.some(r => r.day === k && r.staff === name), tip = `${dEsc(name)}, ${fmtDate(k)}`;
+      const inner = on
+        ? (ce ? `<button class="r-on" onclick="toggleRota(${n},'${k}')" aria-label="${tip}: working. Press to remove" title="Remove shift"><i data-lucide="check"></i></button>` : `<span class="r-on" aria-label="${tip}: working"><i data-lucide="check"></i></span>`)
+        : (ce ? `<button class="r-add" onclick="toggleRota(${n},'${k}')" aria-label="${tip}: off. Press to add" title="Add shift"><i data-lucide="plus"></i></button>` : '<span></span>');
+      return `<div class="r-cell${k===todayKey?' now':''}">${inner}</div>`;
+    }).join('');
   });
-  const weekLabel = rotaWeekStart.toLocaleDateString('en-GB', {day:'numeric', month:'long', year:'numeric'});
-  const dayNames = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+  html += `<div class="r-sum l">Working</div>` + keys.map(k => `<div class="r-sum">${new Set(rotaShifts.filter(r => r.day === k).map(r => r.staff)).size}</div>`).join('');
+  wrap.innerHTML = rotaRows.length ? `<div class="r-grid">${html}</div>` : `<div class="d-none">Add your staff first, then plan the week here.</div>`;
+  lucide.createIcons();
+}
 
-  let html = `<div style="display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--border);background:var(--surface2)">
-    <button onclick="rotaWeekOffset(-1)" style="border:1px solid var(--border2);background:var(--surface);border-radius:6px;padding:5px 12px;cursor:pointer;font-size:13px;font-weight:600;color:var(--fg)">&#8249; Prev</button>
-    <span style="flex:1;text-align:center;font-size:14px;font-weight:700;color:var(--fg)">Week of ${weekLabel}</span>
-    <button onclick="rotaWeekOffset(1)" style="border:1px solid var(--border2);background:var(--surface);border-radius:6px;padding:5px 12px;cursor:pointer;font-size:13px;font-weight:600;color:var(--fg)">Next &#8250;</button>
-  </div>
-  <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:0;min-width:560px">`;
-
-  days.forEach((date, i) => {
-    const key = dateKey(date);
-    const isToday = key === todayKey;
-    const shifts = rotaShifts.filter(r => r.day === key);
-    html += `<div style="border-right:1px solid var(--border);${i===6?'border-right:none':''}">
-      <div style="padding:8px 6px;text-align:center;background:${isToday?'var(--primary)':'var(--surface2)'};color:${isToday?'#fff':'var(--fg2)'};border-bottom:1px solid var(--border)">
-        <div style="font-size:11px;font-weight:700">${dayNames[i]}</div>
-        <div style="font-size:16px;font-weight:800">${date.getDate()}</div>
-        <div style="font-size:10px;opacity:.7">${date.toLocaleDateString('en-GB',{month:'short'})}</div>
-      </div>
-      <div style="padding:6px 5px;min-height:80px">
-        ${shifts.map(s => `
-          <div style="display:flex;align-items:center;gap:4px;background:var(--surface2);border-radius:20px;padding:3px 6px 3px 3px;margin-bottom:4px">
-            <span style="width:20px;height:20px;border-radius:50%;background:${s.color};display:inline-flex;align-items:center;justify-content:center;font-size:8px;font-weight:800;color:#fff;flex-shrink:0">${initials(s.staff)}</span>
-            <span style="font-size:10px;font-weight:600;color:var(--fg);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${escHtml(s.staff)}</span>
-            ${ce?`<button onclick="deleteRotaShift('${s.id}')" style="border:none;background:transparent;color:var(--fg3);cursor:pointer;font-size:12px;line-height:1;padding:0;flex-shrink:0">✕</button>`:''}
-          </div>`).join('')}
-        ${ce?`<button onclick="openRotaForDate('${key}')" style="width:100%;border:1px dashed var(--border2);background:transparent;border-radius:20px;padding:3px;font-size:10px;color:var(--fg3);cursor:pointer">+ Add</button>`:''}
-      </div>
-    </div>`;
-  });
-  html += '</div>';
-  wrap.innerHTML = html;
+function toggleRota(n, day) {
+  if (!canEdit()) { showToast('No edit permission','error'); return; }
+  const name = rotaRows[n], on = rotaShifts.filter(r => r.day === day && r.staff === name);
+  if (on.length) {
+    rotaShifts = rotaShifts.filter(r => !on.includes(r));
+    on.forEach(r => sb.from('rota_shifts').delete().eq('id', r.id).then(({error}) => { if (error) showToast('Delete failed: '+error.message,'error'); }));
+  } else {
+    const u = users.find(x => x.name === name), shift = { id: genId(), staff: name, color: u ? u.color : '#2F5D50', day };
+    rotaShifts.push(shift);
+    sb.from('rota_shifts').insert({ id:shift.id, yard_id:currentYardId, staff_name:name, staff_color:shift.color, day, start_time:'', end_time:'', notes:'' })
+      .then(({error}) => { if (error) showToast('Save failed: '+error.message,'error'); });
+  }
+  renderRota(); renderStaff();
 }
 
 function rotaWeekOffset(dir) {
@@ -3426,7 +3472,7 @@ function settingsTab(tab, el) {
 document.addEventListener('DOMContentLoaded', async () => {
   lucide.createIcons();
   const now = new Date();
-  document.getElementById('dashDate').textContent = now.toLocaleDateString('en-US',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+  document.getElementById('dashDate').textContent = now.toLocaleDateString('en-GB',{weekday:'long',year:'numeric',month:'long',day:'numeric'}).replace(',','');
   document.getElementById('t-due').value = now.toISOString().split('T')[0];
 
   // Not configured yet — show setup guide
